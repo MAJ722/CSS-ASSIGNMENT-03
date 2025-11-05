@@ -1,0 +1,62 @@
+.box {
+    background-color:#ff6e61 ;
+    width: 100px;
+    height: 100px;
+}
+.box-1 {
+    background-color:rgba(106, 91, 148) ;
+    width: 100px;
+    height: 100px;
+    
+}
+.box-2 {
+    background-color:hsl(84, 57%, 43%) ;
+    width: 100px;
+    height: 100px; 
+
+}
+.box-3 {
+    background-color:#f6cac9 ;
+    width: 100px;
+    height: 100px;
+}
+.box-4 {
+    background-color:rgba(145, 168, 209) ;
+    width: 100px;
+    height: 100px;
+}
+.box-5 {
+    background-color:hsl(2, 39%, 37%) ;
+    width: 100px;
+    height: 100px;
+}
+.box-6 {
+    background-color: #b564a7;
+    width: 100px;
+    height: 100px;
+}
+.box-7 {
+    background-color:rgba(0, 154, 118) ;
+    width: 100px;
+    height: 100px;
+}
+.box-8 {
+    background-color:hsl(10, 76%, 40%) ;
+    width: 100px;
+    height: 100px;
+}
+.box-9 {
+    background-color:#44b8ad ;
+    width: 100px;
+    height: 100px;
+}
+.box-10 {
+    background-color:rgba(239, 191, 80) ;
+    width: 100px;
+    height: 100px;
+}
+.box-11 {
+    background-color:hsl(238, 41%, 49%) ;
+    width: 100px;
+    height: 100;
+}
